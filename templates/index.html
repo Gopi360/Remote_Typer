@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Remote Code Typer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            background: #f9f9f9;
+            color: #333;
+        }
+        h2 {
+            color: #4CAF50;
+        }
+        textarea {
+            width: 100%;
+            height: 300px;
+            font-family: monospace;
+            font-size: 14px;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: none;
+            background: #4CAF50;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h2>📄 Remote Code Typer</h2>
+    <p>Paste or write your code below, then click <b>Type Code</b>.  
+       You’ll have <b>3 seconds</b> to place your cursor where you want the code to be typed.</p>
+
+    <form method="POST">
+        <textarea name="code" placeholder="Write or paste your code here..."></textarea><br>
+        <button type="submit">Type Code</button>
+    </form>
+</body>
+</html>
